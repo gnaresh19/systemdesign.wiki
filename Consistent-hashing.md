@@ -1,5 +1,3 @@
-## Consistent hashing
-
 
 ### What is consistent hashing
 
