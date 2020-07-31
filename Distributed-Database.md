@@ -54,5 +54,5 @@ Topics to cover:
           
 ![](https://user-images.githubusercontent.com/6336146/89001360-dbae5800-d2ae-11ea-8c2d-8c2ed0267bcd.png)
 
-     Strongly consistent, highly performant distributed db  https://www.cs.princeton.edu/events/25507
+- Strongly consistent, highly performant distributed db  https://www.cs.princeton.edu/events/25507
 
