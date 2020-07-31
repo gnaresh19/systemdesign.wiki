@@ -1,13 +1,11 @@
-Hashtable
+
+## Key features
+* Support distributed functionality
+* concurrency
+* dynamically scale
 
 
-Key features
-    - Support distributed functionality
-    - concurrency
-    - dynamically scale
-
-
-Operations
+## Operations
 - put
 - get
 - remove
@@ -18,4 +16,4 @@ Operations
 - containsKey
 
 
-Hashing algorithm
+## Hashing algorithm
