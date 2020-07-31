@@ -1,1 +1,1 @@
-TODO
+Consistent hashing
