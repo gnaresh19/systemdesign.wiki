@@ -17,3 +17,8 @@
 
 
 ## Hashing algorithm
+
+How the hash function is implemented in HashMap
+
+https://dzone.com/articles/hashmap-internal
+
